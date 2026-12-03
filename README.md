@@ -8,13 +8,17 @@
 
 #### Statistical Data
 
+<!--
 <a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=69091901" target="_blank" style="display: block" align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=69091901&image_size=auto&color_scheme=dark" width="771" height="auto">
     <img alt="Dashboard stats of @wyf7685" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=69091901&image_size=auto&color_scheme=light" width="771" height="auto">
   </picture>
 </a>
+-->
 <!-- Made with [OSS Insight](https://ossinsight.io/) -->
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=wyf7685&show_icons=true&include_all_commits=true&theme=dark_github)](https://github-stats-extended.vercel.app/api?username=wyf7685&show_icons=true&include_all_commits=true&theme=dark_github)
 
 #### Languages
 
